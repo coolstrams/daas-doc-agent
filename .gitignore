@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 环境
+.env
+.venv/
+venv/
+
+# 数据
+data/
+*.db
+*.sqlite3
+
+# 知识库文档
+企业知识库文档/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
